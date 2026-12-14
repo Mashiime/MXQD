@@ -572,14 +572,13 @@ footer #flex-container {
   }
 }
 
-/* LARGE SCREEN OPTIMIZATION */
+/* CONTENT MAX WIDTH */
 
-@media only screen and (min-width: 1800px) {
-
-  /* Expanded projects */
+@media only screen and (min-width: 1200px) {
 
   .posts.is-expanded {
-    max-width: 1600px;
+    width: 100%;
+    max-width: 1100px;
     margin-inline: auto;
   }
 
@@ -588,11 +587,14 @@ footer #flex-container {
     height: auto;
   }
 
-  /* About page */
-
   .pt-page-2 article {
-    max-width: 1440px;
+    max-width: 1200px;
     margin-inline: auto;
+  }
+
+  .pt-page-2 .profil {
+    width: 480px;
+    height: auto;
   }
 
 }
