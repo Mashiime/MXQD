@@ -571,3 +571,28 @@ footer #flex-container {
       width:16.6667%
   }
 }
+
+/* LARGE SCREEN OPTIMIZATION */
+
+@media only screen and (min-width: 1800px) {
+
+  /* Expanded projects */
+
+  .posts.is-expanded {
+    max-width: 1600px;
+    margin-inline: auto;
+  }
+
+  .posts.is-expanded article img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* About page */
+
+  .pt-page-2 article {
+    max-width: 1440px;
+    margin-inline: auto;
+  }
+
+}
