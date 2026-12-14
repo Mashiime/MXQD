@@ -558,43 +558,37 @@ footer #flex-container {
       width:25%
   }
   
+  .posts.is-expanded {
+  z-index: 1000;
+  width: 70%;
+  height: 70%;
+  top: 0;
+}
+  
 }
 
 @media only screen and (min-width: 2400px) {
   .posts {
       width:20%
   }
+
+	  .posts.is-expanded {
+  z-index: 1000;
+  width: 70%;
+  height: 70%;
+  top: 0;
+}
 }
 
 @media only screen and (min-width: 3000px) {
   .posts {
       width:16.6667%
   }
+
+	  .posts.is-expanded {
+  z-index: 1000;
+  width: 70%;
+  height: 70%;
+  top: 0;
 }
-
-/* CONTENT MAX WIDTH */
-
-@media only screen and (min-width: 1200px) {
-
-  .posts.is-expanded {
-    width: 100%;
-    max-width: 1100px;
-    margin-inline: auto;
-  }
-
-  .posts.is-expanded article img {
-    width: 100%;
-    height: auto;
-  }
-
-  .pt-page-2 article {
-    max-width: 1200px;
-    margin-inline: auto;
-  }
-
-  .pt-page-2 .profil {
-    width: 480px;
-    height: auto;
-  }
-
 }
