@@ -560,8 +560,8 @@ footer #flex-container {
   
   .posts.is-expanded {
   z-index: 1000;
-  width: 70%;
-  height: 70%;
+  width: 75%;
+  height: auto;
   top: 0;
 }
   
@@ -571,24 +571,26 @@ footer #flex-container {
   .posts {
       width:20%
   }
-
-	  .posts.is-expanded {
+	
+  .posts.is-expanded {
   z-index: 1000;
   width: 55%;
-  height: 55%;
+  height: auto;
   top: 0;
 }
+	
 }
 
 @media only screen and (min-width: 3000px) {
   .posts {
       width:16.6667%
   }
-
-	  .posts.is-expanded {
+	
+  .posts.is-expanded {
   z-index: 1000;
-  width: 40%;
-  height: 40%;
+  width: 45%;
+  height: auto;
   top: 0;
 }
+
 }
